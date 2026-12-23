@@ -12,8 +12,8 @@ const SERVICES = [
     badge: 'Terlaris',
     featured: true,
     title: 'Pendirian PT Lengkap',
-    price: 'Rp 4 Jt',
-    note: 'Mulai dari',
+    price: 'Mulai dari Rp4 juta',
+    note: '',
     image: 'https://www.izinamanah.com/wp-content/uploads/2022/01/pendirian-pt.jpg',
     alt: 'Jasa Pendirian PT Lengkap Tangerang',
     items: ['Akta & SK Kemenkumham', 'NIB OSS RBA & Sertifikat Standar', 'NPWP Badan, SKT & BPJS'],
@@ -23,8 +23,8 @@ const SERVICES = [
     id: 'cv-pma',
     category: 'pendirian',
     title: 'CV, Firma, Koperasi & PT PMA',
-    price: 'Rp 2,5 Jt',
-    note: 'Firma • CV 3 Jt • PMA 8 Jt',
+    price: 'Mulai dari Rp2,5 juta',
+    note: 'Firma Rp2,5 juta • CV Rp3 juta • PMA Rp8 juta',
     image: 'https://www.izinamanah.com/wp-content/uploads/2023/09/pendirian-pt-tangerang.jpg',
     alt: 'Jasa Pendirian CV Firma Koperasi dan PT PMA',
     items: ['Akta Notaris & Pengesahan', 'NIB OSS RBA & NPWP Badan', 'Pendampingan PMA (BKPM)'],
@@ -36,30 +36,30 @@ const SERVICES = [
     badge: 'Siap Tender',
     featured: true,
     title: 'Paket SBU, SBUJK, SBUJPTL & IUJP',
-    price: 'Rp 12 Jt',
+    price: 'Mulai dari Rp12 juta',
     note: 'Paket lengkap',
     image: 'https://www.izinamanah.com/wp-content/uploads/2023/09/pengurusan-sbu-tangerang.jpg',
     alt: 'Jasa Pengurusan SBU SBUJK SBUJPTL IUJP',
-    items: ['SBU + Kartu Tanda Anggota (KTA)', 'SKA / SKT, PJTBU & PJSKBU', 'SIUJK & Verifikasi OSS RBA'],
+    items: ['SBU + Kartu Tanda Anggota (KTA)', 'SKK Konstruksi, PJTBU & PJSKBU', 'NIB & SBU Terverifikasi OSS RBA'],
     waText: 'Halo Izin Amanah, saya butuh pengurusan SBU/SBUJK/IUJP.',
   },
   {
     id: 'izin-khusus',
     category: 'sertifikasi',
     title: 'ISO, HAKI, PIRT & IPAK',
-    price: 'Rp 3,9 Jt',
-    note: 'HAKI • PIRT 6,5 Jt • IPAK 15 Jt',
+    price: 'Mulai dari Rp3,9 juta',
+    note: 'HAKI Rp3,9 juta • PIRT Rp6,5 juta • IPAK Rp15 juta',
     image: 'https://www.izinamanah.com/wp-content/uploads/2022/01/izin-lanjutan.jpg',
     alt: 'Jasa Pengurusan ISO HAKI PIRT dan IPAK',
-    items: ['HAKI Merek & Paten (DJKI)', 'ISO 9001, 14001 & 45001', 'Izin Edar PIRT & IPAK'],
+    items: ['HAKI Merek & Paten (DJKI)', 'ISO 9001, 14001 & 45001', 'Izin PIRT (SPP-IRT) & IPAK'],
     waText: 'Halo Izin Amanah, saya ingin tanya ISO/HAKI/PIRT/IPAK.',
   },
   {
     id: 'notaris',
     category: 'notaris',
     title: 'Perubahan Akta & Likuidasi PT',
-    price: 'Rp 700 Rb',
-    note: 'Waarmerking • Akta 5,5 Jt',
+    price: 'Mulai dari Rp700 ribu',
+    note: 'Waarmerking • Akta Rp5,5 juta',
     image: 'https://www.izinamanah.com/wp-content/uploads/2022/01/layanan-1-1.jpg',
     alt: 'Jasa Perubahan Akta Notaris dan Likuidasi PT',
     items: ['Perubahan Akta & Akta Cabang', 'Akta Jual Beli & Pisah Harta', 'Likuidasi / Penutupan PT'],
@@ -69,8 +69,8 @@ const SERVICES = [
     id: 'vo-pkp',
     category: 'kantor',
     title: 'Virtual Office & Pengurusan PKP',
-    price: 'Jabodetabek',
-    note: 'Siap Verifikasi PKP',
+    price: 'Alamat di Jabodetabek, Siap Verifikasi PKP',
+    note: '',
     image: 'https://www.izinamanah.com/wp-content/uploads/2022/01/layanan-2-1.jpg',
     alt: 'Layanan Virtual Office Jabodetabek dan Pengurusan PKP',
     items: ['Domisili Resmi Jakarta & Tangerang', 'SPPKP & Aktivasi Akun PKP', 'Sertifikat Elektronik & Faktur'],
@@ -90,7 +90,7 @@ const ARTICLES = [
   {
     meta: 'Konstruksi • Juli 2025',
     title: 'Syarat Pengurusan SBUJK Kontraktor',
-    desc: 'Checklist tenaga ahli SKA/SKT, PJTBU, dan OSS RBA untuk proyek konstruksi.',
+    desc: 'Checklist tenaga ahli SKK Konstruksi, PJTBU, dan OSS RBA untuk proyek konstruksi.',
     img: 'https://www.izinamanah.com/wp-content/uploads/2025/07/Jasa-Pengurusan-SBUJK.jpg',
     wa: 'Halo Izin Amanah, saya ingin tanya panduan SBUJK.',
   },
@@ -103,10 +103,10 @@ const ARTICLES = [
   },
   {
     meta: 'Legalitas • Panduan KBLI',
-    title: 'Memilih KBLI 2020 untuk PT & CV',
+    title: 'Memilih KBLI 2025 untuk PT & CV',
     desc: 'Panduan menentukan kode KBLI agar NIB dan PKP perusahaan langsung disetujui.',
     img: 'https://www.izinamanah.com/wp-content/uploads/2023/09/jasa-pengurusan-izin-usaha-tangerang.jpg',
-    wa: 'Halo Izin Amanah, saya ingin konsultasi KBLI 2020.',
+    wa: 'Halo Izin Amanah, saya ingin konsultasi KBLI 2025.',
   },
 ];
 
@@ -121,7 +121,7 @@ const FAQS = [
   },
   {
     q: 'Apa syarat dasar mendirikan PT atau CV?',
-    a: 'Cukup siapkan KTP & NPWP pendiri, 3 opsi nama perusahaan, bidang KBLI 2020, dan domisili/Virtual Office.',
+    a: 'Cukup siapkan KTP & NPWP pendiri, 3 opsi nama perusahaan, bidang KBLI 2025, dan domisili/Virtual Office.',
   },
 ];
 
@@ -243,10 +243,10 @@ export default function HomePage() {
             <div>
               <span className="hero-pill">Konsultan Legalitas &amp; Perizinan Usaha</span>
               <h1 className="hero-h1">
-                Pendirian PT, CV, PMA &amp; SBUJK <span>Cepat, Aman &amp; Transparan</span>
+                Urus PT, CV, PMA &amp; SBUJK <span>Tanpa Ribet, Biaya Jelas Sejak Awal</span>
               </h1>
               <p className="hero-desc">
-                Solusi legalitas usaha resmi OSS RBA &amp; KBLI 2020 untuk UMKM, kontraktor, dan investor asing.
+                Solusi legalitas usaha resmi OSS RBA &amp; KBLI 2025 untuk UMKM, kontraktor, dan investor asing.
               </p>
               <div className="hero-cta">
                 <a
@@ -262,7 +262,7 @@ export default function HomePage() {
                 </a>
               </div>
               <div className="hero-badges">
-                <div><strong>DP / Berkas Jadi</strong><span>Pembayaran aman</span></div>
+                <div><strong>Bayar DP atau Setelah Berkas Jadi</strong><span>Pembayaran aman</span></div>
                 <div><strong>Tanpa Biaya Tambahan</strong><span>Harga jelas di awal</span></div>
                 <div><strong>Antar Dokumen</strong><span>Langsung ke lokasi</span></div>
               </div>
@@ -276,10 +276,10 @@ export default function HomePage() {
                 />
               </div>
               <div className="promo-grid">
-                <div className="promo-item"><strong>Pendirian PT</strong><span>Mulai Rp 4 Jt</span></div>
-                <div className="promo-item"><strong>CV / Firma</strong><span>Mulai Rp 2,5 Jt</span></div>
-                <div className="promo-item"><strong>PT PMA</strong><span>Mulai Rp 8 Jt</span></div>
-                <div className="promo-item"><strong>SBUJK / IUJP</strong><span>Rp 12 Jt</span></div>
+                <div className="promo-item"><strong>Pendirian PT</strong><span>Mulai dari Rp4 juta</span></div>
+                <div className="promo-item"><strong>CV / Firma</strong><span>Firma mulai Rp2,5 juta • CV Rp3 juta</span></div>
+                <div className="promo-item"><strong>PT PMA</strong><span>Mulai dari Rp8 juta</span></div>
+                <div className="promo-item"><strong>SBUJK / IUJP</strong><span>Mulai dari Rp12 juta</span></div>
               </div>
             </div>
           </div>
@@ -299,7 +299,7 @@ export default function HomePage() {
                 <span className="pas-tag">1. Masalah</span>
                 <h3>Proses Rumit &amp; Biaya Tidak Jelas</h3>
                 <ul>
-                  <li>• Bingung pilih kode KBLI 2020 di OSS RBA</li>
+                  <li>• Bingung pilih kode KBLI 2025 di OSS RBA</li>
                   <li>• Khawatir biaya tambahan di tengah proses</li>
                   <li>• Takut bayar penuh sebelum berkas jadi</li>
                 </ul>
@@ -366,7 +366,7 @@ export default function HomePage() {
                     <div>
                       <h3 className="service-title">{s.title}</h3>
                       <div className="service-price">
-                        {s.price} <small>/ {s.note}</small>
+                        {s.price}{s.note ? <small> / {s.note}</small> : null}
                       </div>
                       <ul className="service-list">
                         {s.items.map((item) => (
@@ -422,7 +422,7 @@ export default function HomePage() {
             </div>
 
             <div className="why-grid">
-              <div className="why-card"><strong>1. Bayar DP / Berkas Jadi</strong><span>Skema pembayaran fleksibel dan aman.</span></div>
+              <div className="why-card"><strong>1. Bayar DP atau Setelah Berkas Jadi</strong><span>Skema pembayaran fleksibel dan aman.</span></div>
               <div className="why-card"><strong>2. Harga Transparan</strong><span>Tanpa biaya tambahan tersembunyi.</span></div>
               <div className="why-card"><strong>3. Notifikasi Progres</strong><span>Update pengerjaan rutin via WhatsApp.</span></div>
               <div className="why-card"><strong>4. Antar Dokumen</strong><span>Berkas asli dikirim ke lokasi Anda.</span></div>
@@ -456,7 +456,7 @@ export default function HomePage() {
           <div className="container">
             <div className="section-head">
               <span className="eyebrow">Blog</span>
-              <h2 className="h2">Artikel Terbaru</h2>
+              <h2 className="h2">Panduan &amp; Konsultasi</h2>
             </div>
             <div className="articles-grid">
               {ARTICLES.map((a) => (
@@ -571,7 +571,7 @@ export default function HomePage() {
                       value={layanan}
                       onChange={(e) => setLayanan(e.target.value)}
                     >
-                      <option value="Pendirian PT">Pendirian PT (Mulai Rp 4 Jt)</option>
+                      <option value="Pendirian PT">Pendirian PT (Mulai dari Rp4 juta)</option>
                       <option value="CV / Firma / Koperasi">CV / Firma / Koperasi</option>
                       <option value="Pendirian PT PMA">Pendirian PT PMA</option>
                       <option value="SBU / SBUJK / IUJP">SBU / SBUJK / SBUJPTL / IUJP</option>
