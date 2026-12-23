@@ -189,7 +189,7 @@ export default function HomePage() {
               <li><a href="#layanan">Layanan</a></li>
               <li><a href="#tentang">Tentang</a></li>
               <li><a href="#portofolio">Portofolio</a></li>
-              <li><a href="#artikel">Artikel</a></li>
+              <li><a href="#artikel">Blog</a></li>
               <li><a href="#kontak">Kontak</a></li>
             </ul>
           </nav>
@@ -220,7 +220,7 @@ export default function HomePage() {
         <a href="#layanan" className="m-link" onClick={() => setMenuOpen(false)}>Layanan &amp; Harga</a>
         <a href="#tentang" className="m-link" onClick={() => setMenuOpen(false)}>Tentang Kami</a>
         <a href="#portofolio" className="m-link" onClick={() => setMenuOpen(false)}>Portofolio</a>
-        <a href="#artikel" className="m-link" onClick={() => setMenuOpen(false)}>Artikel SEO</a>
+        <a href="#artikel" className="m-link" onClick={() => setMenuOpen(false)}>Blog</a>
         <a href="#kontak" className="m-link" onClick={() => setMenuOpen(false)}>Kontak</a>
         <a
           href={`${WA_BASE}?text=${encodeURIComponent('Halo Izin Amanah, saya ingin konsultasi gratis.')}`}
@@ -448,12 +448,12 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Articles SEO */}
+        {/* Blog */}
         <section className="section" id="artikel">
           <div className="container">
             <div className="section-head">
-              <span className="eyebrow">Panduan SEO &amp; Regulasi</span>
-              <h2 className="h2">Artikel Perizinan Usaha</h2>
+              <span className="eyebrow">Blog</span>
+              <h2 className="h2">Artikel Terbaru</h2>
             </div>
             <div className="articles-grid">
               {ARTICLES.map((a) => (
