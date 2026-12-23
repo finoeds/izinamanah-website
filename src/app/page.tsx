@@ -88,18 +88,21 @@ const GALLERY = [
 
 const ARTICLES = [
   {
+    meta: 'Konstruksi • Juli 2025',
     title: 'Syarat Pengurusan SBUJK Kontraktor',
     desc: 'Checklist tenaga ahli SKA/SKT, PJTBU, dan OSS RBA untuk proyek konstruksi.',
     img: 'https://www.izinamanah.com/wp-content/uploads/2025/07/Jasa-Pengurusan-SBUJK.jpg',
     wa: 'Halo Izin Amanah, saya ingin tanya panduan SBUJK.',
   },
   {
+    meta: 'Energi • Juni 2025',
     title: 'Alur Pengurusan SBUJPTL Kelistrikan',
     desc: 'Klasifikasi bidang tenaga listrik dan syarat PJSKBU hingga sertifikat terbit.',
     img: 'https://www.izinamanah.com/wp-content/uploads/2025/06/Jasa-Pengurusan-SBUJPTL.jpg',
     wa: 'Halo Izin Amanah, saya ingin tanya panduan SBUJPTL.',
   },
   {
+    meta: 'Legalitas • Panduan KBLI',
     title: 'Memilih KBLI 2020 untuk PT & CV',
     desc: 'Panduan menentukan kode KBLI agar NIB dan PKP perusahaan langsung disetujui.',
     img: 'https://www.izinamanah.com/wp-content/uploads/2023/09/jasa-pengurusan-izin-usaha-tangerang.jpg',
@@ -317,7 +320,7 @@ export default function HomePage() {
                 <h3>Cepat, Transparan &amp; Bayar Fleksibel</h3>
                 <ul>
                   <li>✓ Bisa DP atau bayar setelah berkas selesai</li>
-                  <li>✓ Harga disepakati di awal tanpa biaya siluman</li>
+                  <li>✓ Harga disepakati di awal tanpa biaya tersembunyi</li>
                   <li>✓ Update progres WhatsApp &amp; dokumen diantar</li>
                 </ul>
               </article>
@@ -463,6 +466,9 @@ export default function HomePage() {
                   </div>
                   <div className="article-body">
                     <div>
+                      <span style={{ display: 'block', fontSize: '0.75rem', fontWeight: 700, color: '#b28228', marginBottom: 6 }}>
+                        {a.meta}
+                      </span>
                       <h3>{a.title}</h3>
                       <p>{a.desc}</p>
                     </div>
@@ -472,7 +478,7 @@ export default function HomePage() {
                       rel="noopener"
                       style={{ fontWeight: 700, fontSize: '0.86rem', color: '#02428a' }}
                     >
-                      Konsultasi Topik Ini →
+                      Tanya Konsultan →
                     </a>
                   </div>
                 </article>
