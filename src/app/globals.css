@@ -306,6 +306,14 @@ button {
 .hero-desc {
   font-size: 0.98rem;
   color: rgba(255, 255, 255, 0.86);
+  margin-bottom: 10px;
+  max-width: 540px;
+}
+
+.hero-note {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--gold-400);
   margin-bottom: 22px;
   max-width: 540px;
 }
@@ -589,6 +597,47 @@ button {
   color: var(--slate-600);
 }
 
+/* Steps (4-Step Flow) */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.step-card {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+  padding: 20px 18px;
+  box-shadow: var(--shadow-sm);
+}
+
+.step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: var(--navy-900);
+  color: var(--gold-400);
+  font-size: 0.82rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.step-card h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--navy-950);
+  margin-bottom: 6px;
+}
+
+.step-card p {
+  font-size: 0.84rem;
+  color: var(--slate-600);
+}
+
 /* Portfolio & Articles */
 .gallery-grid {
   display: grid;
@@ -798,7 +847,7 @@ button {
 /* Tablet (768px - 1024px): 2-column layout */
 @media (max-width: 1024px) {
   .hero-grid, .about-grid { grid-template-columns: 1fr; }
-  .pas-grid, .services-grid, .why-grid, .articles-grid { grid-template-columns: repeat(2, 1fr); }
+  .pas-grid, .services-grid, .steps-grid, .why-grid, .articles-grid { grid-template-columns: repeat(2, 1fr); }
   .gallery-grid { grid-template-columns: repeat(3, 1fr); }
 }
 
@@ -808,7 +857,7 @@ button {
   .menu-toggle { display: inline-flex; }
   .section { padding-block: 40px; }
   .hero { padding-block: 32px 40px; }
-  .hero-badges, .promo-grid, .pas-grid, .services-grid, .why-grid, .articles-grid, .contact-grid, .footer-grid {
+  .hero-badges, .promo-grid, .pas-grid, .services-grid, .steps-grid, .why-grid, .articles-grid, .contact-grid, .footer-grid {
     grid-template-columns: 1fr;
   }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }

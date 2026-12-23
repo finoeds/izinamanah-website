@@ -17,7 +17,7 @@ const serif = Cormorant_Garamond({
 export const metadata: Metadata = {
   title: 'Jasa Pendirian PT, CV, SBUJK & Konsultan Legalitas | Izin Amanah',
   description:
-    'Konsultan legalitas usaha Tangerang & Jabodetabek. Jasa pendirian PT, CV, PT PMA, SBUJK, SBUJPTL, IUJP, ISO, HAKI, PKP, dan Virtual Office. Bayar DP atau berkas jadi.',
+    'Konsultan legalitas usaha Tangerang & Jabodetabek. Jasa pendirian PT, CV, PT PMA, SBUJK, SBUJPTL, IUJP, ISO, HAKI, PKP, dan Virtual Office. Bayar DP atau setelah berkas jadi.',
   keywords: [
     'jasa pendirian PT',
     'jasa pendirian CV',

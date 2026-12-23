@@ -17,6 +17,7 @@ const SERVICES = [
     image: 'https://www.izinamanah.com/wp-content/uploads/2022/01/pendirian-pt.jpg',
     alt: 'Jasa Pendirian PT Lengkap Tangerang',
     items: ['Akta & SK Kemenkumham', 'NIB OSS RBA & Sertifikat Standar', 'NPWP Badan, SKT & BPJS'],
+    ctaLabel: 'Tanya Paket PT',
     waText: 'Halo Izin Amanah, saya ingin konsultasi Pendirian PT.',
   },
   {
@@ -28,6 +29,7 @@ const SERVICES = [
     image: 'https://www.izinamanah.com/wp-content/uploads/2023/09/pendirian-pt-tangerang.jpg',
     alt: 'Jasa Pendirian CV Firma Koperasi dan PT PMA',
     items: ['Akta Notaris & Pengesahan', 'NIB OSS RBA & NPWP Badan', 'Pendampingan PMA (BKPM)'],
+    ctaLabel: 'Tanya Paket CV / PMA',
     waText: 'Halo Izin Amanah, saya ingin tanya paket CV/Firma/Koperasi/PMA.',
   },
   {
@@ -41,6 +43,7 @@ const SERVICES = [
     image: 'https://www.izinamanah.com/wp-content/uploads/2023/09/pengurusan-sbu-tangerang.jpg',
     alt: 'Jasa Pengurusan SBU SBUJK SBUJPTL IUJP',
     items: ['SBU + Kartu Tanda Anggota (KTA)', 'SKK Konstruksi, PJTBU & PJSKBU', 'NIB & SBU Terverifikasi OSS RBA'],
+    ctaLabel: 'Tanya Syarat SBUJK',
     waText: 'Halo Izin Amanah, saya butuh pengurusan SBU/SBUJK/IUJP.',
   },
   {
@@ -52,6 +55,7 @@ const SERVICES = [
     image: 'https://www.izinamanah.com/wp-content/uploads/2022/01/izin-lanjutan.jpg',
     alt: 'Jasa Pengurusan ISO HAKI PIRT dan IPAK',
     items: ['HAKI Merek & Paten (DJKI)', 'ISO 9001, 14001 & 45001', 'Izin PIRT (SPP-IRT) & IPAK'],
+    ctaLabel: 'Tanya Izin & Sertifikasi',
     waText: 'Halo Izin Amanah, saya ingin tanya ISO/HAKI/PIRT/IPAK.',
   },
   {
@@ -63,6 +67,7 @@ const SERVICES = [
     image: 'https://www.izinamanah.com/wp-content/uploads/2022/01/layanan-1-1.jpg',
     alt: 'Jasa Perubahan Akta Notaris dan Likuidasi PT',
     items: ['Perubahan Akta & Akta Cabang', 'Akta Jual Beli & Pisah Harta', 'Likuidasi / Penutupan PT'],
+    ctaLabel: 'Tanya Layanan Notaris',
     waText: 'Halo Izin Amanah, saya butuh layanan Perubahan Akta / Likuidasi.',
   },
   {
@@ -74,8 +79,16 @@ const SERVICES = [
     image: 'https://www.izinamanah.com/wp-content/uploads/2022/01/layanan-2-1.jpg',
     alt: 'Layanan Virtual Office Jabodetabek dan Pengurusan PKP',
     items: ['Domisili Resmi Jakarta & Tangerang', 'SPPKP & Aktivasi Akun PKP', 'Sertifikat Elektronik & Faktur'],
+    ctaLabel: 'Tanya Virtual Office & PKP',
     waText: 'Halo Izin Amanah, saya ingin tanya Virtual Office & PKP.',
   },
+];
+
+const STEPS = [
+  { num: '01', title: 'Konsultasi', desc: 'Diskusikan kebutuhan legalitas dan rincian biaya di awal.' },
+  { num: '02', title: 'Kirim Berkas', desc: 'Kirimkan data persyaratan sesuai arahan tim kami.' },
+  { num: '03', title: 'Proses & Update', desc: 'Pengerjaan diurus dengan update progres melalui WhatsApp.' },
+  { num: '04', title: 'Dokumen Diantar', desc: 'Berkas asli diantar langsung ke lokasi Anda.' },
 ];
 
 const GALLERY = [
@@ -192,18 +205,18 @@ export default function HomePage() {
               <li><a href="#layanan">Layanan</a></li>
               <li><a href="#tentang">Tentang</a></li>
               <li><a href="#portofolio">Portofolio</a></li>
-              <li><a href="#artikel">Blog</a></li>
+              <li><a href="#artikel">Panduan</a></li>
               <li><a href="#kontak">Kontak</a></li>
             </ul>
           </nav>
 
           <a
-            href={`${WA_BASE}?text=${encodeURIComponent('Halo Izin Amanah, saya ingin konsultasi gratis.')}`}
+            href={`${WA_BASE}?text=${encodeURIComponent('Halo Izin Amanah, saya ingin konsultasi legalitas usaha.')}`}
             target="_blank"
             rel="noopener"
             className="btn btn-gold nav-cta"
           >
-            Konsultasi Gratis
+            Konsultasi Sekarang
           </a>
 
           <button
@@ -223,10 +236,10 @@ export default function HomePage() {
         <a href="#layanan" className="m-link" onClick={() => setMenuOpen(false)}>Layanan &amp; Harga</a>
         <a href="#tentang" className="m-link" onClick={() => setMenuOpen(false)}>Tentang Kami</a>
         <a href="#portofolio" className="m-link" onClick={() => setMenuOpen(false)}>Portofolio</a>
-        <a href="#artikel" className="m-link" onClick={() => setMenuOpen(false)}>Blog</a>
+        <a href="#artikel" className="m-link" onClick={() => setMenuOpen(false)}>Panduan</a>
         <a href="#kontak" className="m-link" onClick={() => setMenuOpen(false)}>Kontak</a>
         <a
-          href={`${WA_BASE}?text=${encodeURIComponent('Halo Izin Amanah, saya ingin konsultasi gratis.')}`}
+          href={`${WA_BASE}?text=${encodeURIComponent('Halo Izin Amanah, saya ingin konsultasi legalitas usaha.')}`}
           target="_blank"
           rel="noopener"
           className="btn btn-gold"
@@ -248,6 +261,9 @@ export default function HomePage() {
               <p className="hero-desc">
                 Solusi legalitas usaha resmi OSS RBA &amp; KBLI 2025 untuk UMKM, kontraktor, dan investor asing.
               </p>
+              <p className="hero-note">
+                Bisa bayar setelah berkas jadi. Dokumen asli diantar ke lokasi Anda.
+              </p>
               <div className="hero-cta">
                 <a
                   href={`${WA_BASE}?text=${encodeURIComponent('Halo Izin Amanah, saya ingin konsultasi legalitas usaha.')}`}
@@ -255,7 +271,7 @@ export default function HomePage() {
                   rel="noopener"
                   className="btn btn-gold"
                 >
-                  Konsultasi Gratis
+                  Konsultasi Sekarang
                 </a>
                 <a href="#layanan" className="btn btn-outline-white">
                   Lihat Layanan &amp; Harga
@@ -384,7 +400,7 @@ export default function HomePage() {
                       className={`btn ${s.featured ? 'btn-gold' : 'btn-outline-navy'}`}
                       style={{ width: '100%' }}
                     >
-                      Konsultasi Paket
+                      {s.ctaLabel}
                     </a>
                   </div>
                 </article>
@@ -393,8 +409,27 @@ export default function HomePage() {
           </div>
         </section>
 
+        {/* 4-Step Flow */}
+        <section className="section section-alt" id="alur">
+          <div className="container">
+            <div className="section-head">
+              <span className="eyebrow">Alur Proses</span>
+              <h2 className="h2">4 Langkah Mudah Urus Legalitas</h2>
+            </div>
+            <div className="steps-grid">
+              {STEPS.map((st) => (
+                <article key={st.num} className="step-card">
+                  <span className="step-num">{st.num}</span>
+                  <h3>{st.title}</h3>
+                  <p>{st.desc}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* About & Why */}
-        <section className="section section-alt" id="tentang">
+        <section className="section" id="tentang">
           <div className="container">
             <div className="about-grid">
               <div className="about-img">
@@ -498,7 +533,9 @@ export default function HomePage() {
               {FAQS.map((f, idx) => (
                 <div key={f.q} className="faq-item">
                   <button
+                    type="button"
                     className="faq-btn"
+                    aria-expanded={openFaq === idx}
                     onClick={() => setOpenFaq(openFaq === idx ? null : idx)}
                   >
                     <span>{f.q}</span>
@@ -523,7 +560,7 @@ export default function HomePage() {
           <div className="container">
             <div className="section-head">
               <span className="eyebrow">Kontak</span>
-              <h2 className="h2">Konsultasi Gratis Sekarang</h2>
+              <h2 className="h2">Konsultasi Sekarang</h2>
             </div>
             <div className="contact-grid">
               <div className="contact-card">
